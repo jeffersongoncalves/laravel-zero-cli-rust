@@ -1,0 +1,40 @@
+INFO  Scaffolded acme/My-Tool-cli-x-cli at tool (binary: My-Tool-cli-x).  
+
+  write My-Tool-cli-x
+  write composer.json
+  write bootstrap/app.php
+  write bootstrap/providers.php
+  write config/app.php
+  write config/commands.php
+  write app/Providers/AppServiceProvider.php
+  write app/Commands/SelfUpdateCommand.php
+  write app/Commands/ExampleCommand.php
+  write box.json
+  write cliff.toml
+  write version.txt
+  write phpstan.neon.dist
+  write phpunit.xml.dist
+  write tests/TestCase.php
+  write tests/Pest.php
+  write tests/Feature/ExampleCommandTest.php
+  write .editorconfig
+  write .gitattributes
+  write .gitignore
+  write LICENSE
+  write CHANGELOG.md
+  write README.md
+  write .github/workflows/release.yml
+  write .github/workflows/run-tests.yml
+  write .github/workflows/phpstan.yml
+  write .github/workflows/fix-php-code-style-issues.yml
+  write .github/dependabot.yml
+  write .github/SECURITY.md
+
+   INFO  Next steps:  
+
+  - composer install
+  - composer test
+  - php My-Tool-cli-x example world
+  - gh repo create acme/My-Tool-cli-x-cli --public --source=tool --remote=origin --push
+  - gh workflow run release.yml --ref main   # builds the PHAR, tags, and publishes
+  - packagist submit https://github.com/acme/My-Tool-cli-x-cli

@@ -1,0 +1,41 @@
+INFO  [dry-run] Scaffolded acme/example-cli at dry (binary: example).  
+
+  write (dry-run) example
+  write (dry-run) composer.json
+  write (dry-run) bootstrap/app.php
+  write (dry-run) bootstrap/providers.php
+  write (dry-run) config/app.php
+  write (dry-run) config/commands.php
+  write (dry-run) app/Providers/AppServiceProvider.php
+  write (dry-run) app/Commands/SelfUpdateCommand.php
+  write (dry-run) app/Commands/ExampleCommand.php
+  write (dry-run) box.json
+  write (dry-run) cliff.toml
+  write (dry-run) version.txt
+  write (dry-run) phpstan.neon.dist
+  write (dry-run) phpunit.xml.dist
+  write (dry-run) tests/TestCase.php
+  write (dry-run) tests/Pest.php
+  write (dry-run) tests/Feature/ExampleCommandTest.php
+  write (dry-run) .editorconfig
+  write (dry-run) .gitattributes
+  write (dry-run) .gitignore
+  write (dry-run) LICENSE
+  write (dry-run) CHANGELOG.md
+  write (dry-run) README.md
+  write (dry-run) .github/workflows/release.yml
+  write (dry-run) .github/workflows/run-tests.yml
+  write (dry-run) .github/workflows/phpstan.yml
+  write (dry-run) .github/workflows/fix-php-code-style-issues.yml
+  write (dry-run) .github/dependabot.yml
+  write (dry-run) .github/SECURITY.md
+  git: (dry-run) git init -q | (dry-run) git checkout -q -B main | (dry-run) git add . | (dry-run) git commit -q -m "chore: scaffold Laravel Zero CLI project"
+
+   INFO  Next steps:  
+
+  - composer install
+  - composer test
+  - php example example world
+  - gh repo create acme/example-cli --public --source=dry --remote=origin --push
+  - gh workflow run release.yml --ref main   # builds the PHAR, tags, and publishes
+  - packagist submit https://github.com/acme/example-cli

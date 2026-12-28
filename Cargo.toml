@@ -1,6 +1,6 @@
 [package]
 name = "laravel-zero-cli-rust"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.85"
 description = "Scaffold new Laravel Zero CLI projects with the release pipeline (PHAR build, self-update, git-cliff changelog, CI) already wired, fully non-interactive."

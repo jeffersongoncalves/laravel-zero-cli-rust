@@ -1,17 +1,17 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Scaffold new Laravel Zero CLI projects with the release pipeline (PHAR build, self-update, git-cliff changelog, CI) already wired.",
   "homepage": "https://github.com/jeffersongoncalves/laravel-zero-cli-rust",
   "license": "MIT",
   "notes": "Installs as `laravel-zero-cli`. Run `composer global remove jeffersongoncalves/laravel-zero-cli` first if you have the PHP version.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jeffersongoncalves/laravel-zero-cli-rust/releases/download/0.1.1/laravel-zero-cli-rust-0.1.1-x86_64-pc-windows-msvc.zip",
-      "hash": "cc2b6b6cb933e68727d210ff97ae6367caa754cea3563aff0407e51d6a560451"
+      "url": "https://github.com/jeffersongoncalves/laravel-zero-cli-rust/releases/download/0.1.2/laravel-zero-cli-rust-0.1.2-x86_64-pc-windows-msvc.zip",
+      "hash": "1e63b4203215f8c9818c9d7ddad8f7b6807c4a83be574c03aa80abcf6b8dec5a"
     },
     "arm64": {
-      "url": "https://github.com/jeffersongoncalves/laravel-zero-cli-rust/releases/download/0.1.1/laravel-zero-cli-rust-0.1.1-aarch64-pc-windows-msvc.zip",
-      "hash": "b532a308f39c15478b78fc7c587cc2743f02526ff4ec1262883bd1c8f6a69298"
+      "url": "https://github.com/jeffersongoncalves/laravel-zero-cli-rust/releases/download/0.1.2/laravel-zero-cli-rust-0.1.2-aarch64-pc-windows-msvc.zip",
+      "hash": "31a474beb18ae744ada1f5441101cdebe73bd1aa5e0380664aeca27f60c3d5bd"
     }
   },
   "bin": "laravel-zero-cli.exe",

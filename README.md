@@ -37,7 +37,7 @@ winget install JeffersonGoncalves.LaravelZeroCliRust
 **Cargo**
 
 ```console
-cargo install laravel-zero-cli-rust
+cargo install jeffersongoncalves-laravel-zero-cli-rust
 ```
 
 **Download**: grab the archive for your machine from [Releases](https://github.com/jeffersongoncalves/laravel-zero-cli-rust/releases) (`x86_64-pc-windows-msvc` for most PCs, `aarch64-pc-windows-msvc` for ARM) and put `laravel-zero-cli.exe` in a folder on your `PATH`. Linux (static musl) and macOS builds are there too.
